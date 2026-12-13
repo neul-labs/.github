@@ -2,103 +2,143 @@
 
 # Neul Labs
 
-**High-performance infrastructure for AI agents.**
+**Production AI engineering for teams that answer to a regulator and to a budget.**
 
-We build the fast parts of the AI stack. Rust-accelerated drop-in replacements for the tools agents actually depend on — LLM gateways, workflow engines, package managers, and developer tooling. Zero config. No rewrites. Just faster.
+We design, build and rescue agentic systems in **Python and Rust**, on **Azure, Google Cloud and AWS**. That includes voice agents and the integration architecture around them. We get them through security, model-risk and compliance review, at a running cost the business case can survive.
 
-[Website](https://www.neullabs.com) · [Docs](https://docs.neullabs.com) · [Support](mailto:contact@neullabs.com)
-
-29 public projects · MIT/Apache 2.0
+[Website](https://www.neullabs.com) · [How we engage](https://www.neullabs.com/engagements) · [Docs](https://docs.neullabs.com) · [contact@neullabs.com](mailto:contact@neullabs.com)
 
 </div>
 
 ---
 
-## Flagship
+## Who we work with
+
+| You are… | What is usually stuck | Where we start |
+|---|---|---|
+| **Head of AI, CTO or CDO** in financial services, insurance, health or the public sector | A pilot that works but can't get past model-risk, DPIA, security or procurement review | [Get an AI system approved](https://www.neullabs.com/solutions/agent-controls) |
+| **Platform or cloud lead** on Azure, Google Cloud or AWS | Agents have to run inside *your* tenancy, with your IAM, network boundary, logging and data residency | [Launch production AI](https://www.neullabs.com/solutions/production-ai) |
+| **AI engineering lead** shipping on LangGraph, LangChain, CrewAI, PydanticAI or LiteLLM | Latency, token spend or fragile state once real traffic and real users arrive | [Fix performance or cost](https://www.neullabs.com/capabilities/performance-engineering) |
+| **Engineering leader** with a Rust need | A hot path, a service or a PyO3 extension that has to be fast, memory-safe and maintainable | [Focused engineering sprint](https://www.neullabs.com/engagements/engineering-sprint) |
+| **Contact-centre or CX owner** | Voice agents that must be low-latency, interruptible and auditable, sometimes on-premises | [Readiness review](https://www.neullabs.com/engagements/readiness-review) |
+| **Architect** connecting AI to core systems | Agents need safe, audited access to databases, APIs and legacy platforms over MCP or A2A | [Unblock an integration](https://www.neullabs.com/capabilities/platform-integrations) |
+
+---
+
+## What we do
+
+### 🦀 Rust engineering
+We write performance-critical services, Python extensions in PyO3 and command-line tools in Rust, and we rewrite slow hot paths behind an unchanged API.
+**In the open:** [fast-litellm](https://github.com/neul-labs/fast-litellm) · [fast-langgraph](https://github.com/neul-labs/fast-langgraph) · [stout](https://github.com/neul-labs/stout) · [rpytest](https://github.com/neul-labs/rpytest) · [gity](https://github.com/neul-labs/gity) · [grite](https://github.com/tokenshore/grite) · [agentvfs](https://github.com/tokenshore/agentvfs) · [unillm](https://github.com/local-llm-net/unillm)
+
+### 🐍 Python AI engineering: LangGraph, LangChain, CrewAI, PydanticAI, LiteLLM
+We don't just use these frameworks. We profile their internals and ship accelerators for them. When your LangGraph checkpoints, CrewAI tools or LiteLLM gateway become the bottleneck, we already know where to look.
+**In the open:** [fast-langgraph](https://github.com/neul-labs/fast-langgraph) · [fast-crewai](https://github.com/neul-labs/fast-crewai) · [fast-litellm](https://github.com/neul-labs/fast-litellm) · [fastagentic](https://github.com/neul-labs/fastagentic) (production runtime for PydanticAI, LangGraph, CrewAI and LangChain) · [ormai](https://github.com/neul-labs/ormai) · [memorg](https://github.com/neul-labs/memorg) · [fastworker](https://github.com/neul-labs/fastworker) · [fast-axolotl](https://github.com/neul-labs/fast-axolotl)
+
+### ☁️ Cloud-native agentic development: Azure, Google Cloud, AWS
+We build agents on each cloud's own stack: Azure AI Foundry and Azure OpenAI, Vertex AI and Google ADK, and Amazon Bedrock. They use your identity, networking, key management and logging, so the system passes your cloud security review rather than working around it.
+**In the open:** [Regulus](https://github.com/esploro-group/regulus), a compliance plane for Google ADK and Vertex AI · [llmdot](https://github.com/local-llm-net/llmdot) (local models for .NET and Azure shops) · [m9m](https://github.com/neul-labs/m9m)
+
+### 🎙️ Voice agents
+We build real-time speech pipelines for customer-facing and contact-centre use: speech-to-text, LLM reasoning, tool calls and text-to-speech, with barge-in, latency budgets and call-level audit trails. They can run in the cloud or entirely on-premises when the audio can't leave the building.
+**In the open:** [clowd](https://github.com/local-llm-net/clowd) (local voice and RAG assistant) · [mullama](https://github.com/local-llm-net/mullama)
+
+### 🔌 AI integration architecture
+Agents are only as useful as the systems they can safely touch. We design the boundary: MCP and A2A servers, scoped database access, sandboxed execution, payment and approval gates, and contracts with audit trails on agent traffic.
+**In the open:** [ormai](https://github.com/neul-labs/ormai) · [mpl](https://github.com/tokenshore/mpl) · [mcp-pay](https://github.com/neul-labs/mcp-pay) · [agentvfs](https://github.com/tokenshore/agentvfs) · [zviz](https://github.com/tokenshore/zviz) · [stratafs](https://github.com/neul-labs/stratafs)
+
+---
+
+## Built for regulated environments
+
+Regulated teams rarely get stuck on the model. They get stuck on **control** and **cost**.
+
+### Control: getting through review
+| Project | What it gives your risk and compliance teams |
+|---|---|
+| [**Regulus**](https://github.com/esploro-group/regulus) · [site ↗](https://regulus.neullabs.com) | Compliance plane for Google ADK. Runtime profiles for the EU AI Act, GDPR, DORA, NIS2, UK GDPR, FCA SYSC, PRA SS1/23 and NHS DSPT, with hash-chained audit, PII redaction, a dual-control kill switch and fail-closed data residency. |
+| [**closegate**](https://github.com/esploro-group/closegate) | One policy gate for finance agents: segregation of duties, materiality rules, human sign-off and a SOX-ready audit log. |
+| [**bondfoundry**](https://github.com/esploro-group/bondfoundry) | Buy-side fixed-income assistant with policy-gated MCP tools mapped to the FINOS AI Governance Framework. |
+| [**mpl**](https://github.com/tokenshore/mpl) | Contracts, quality measurement and audit trails for agent and MCP traffic. |
+| [**ormai**](https://github.com/neul-labs/ormai) · [site ↗](https://ormai.neullabs.com) | Gives agents database access without the risk: scoped, policy-checked, audited. |
+| [**agentvfs**](https://github.com/tokenshore/agentvfs) · [**zviz**](https://github.com/tokenshore/zviz) | Checkpoint, roll back and isolate what an agent does on disk, and run code you can't trust. |
+
+### Cost: making the business case hold
+| Project | Where the saving comes from |
+|---|---|
+| [**fast-litellm**](https://github.com/neul-labs/fast-litellm) · [**fast-langgraph**](https://github.com/neul-labs/fast-langgraph) · [**fast-crewai**](https://github.com/neul-labs/fast-crewai) | Rust drop-ins for the hot paths of the Python agent stack: less compute per request, with no rewrite. |
+| [**ringlet**](https://github.com/tokenshore/ringlet) | One CLI across coding agents, with provider profiles and cost tracking. |
+| [**local-llm-net**](https://github.com/local-llm-net) ([mullama](https://github.com/local-llm-net/mullama), [unillm](https://github.com/local-llm-net/unillm), [llmdot](https://github.com/local-llm-net/llmdot), [llamafu](https://github.com/local-llm-net/llamafu)) | Run open models inside your own boundary, on servers, desktops, .NET and mobile, when per-token pricing or data residency rules out hosted APIs. |
+
+---
+
+## Research behind the work
+
+We publish the evaluation and assurance work our engagements rely on.
+
+- [principle-bench](https://github.com/sarkar-dipankar/principle-bench): a four-axis trustworthiness benchmark for LLM-as-judge in principle-based regulation
+- [llm-evaluation-self-audit](https://github.com/sarkar-dipankar/llm-evaluation-self-audit): *How Reproducible Are Evaluation Conclusions?* (arXiv:2609.30074)
+- [agent-risk-evidence](https://github.com/sarkar-dipankar/agent-risk-evidence): *Insuring Agentic Processes*, covering component measurements and attestation audits
+- [ebrag-vecdb-2026-paper](https://github.com/sarkar-dipankar/ebrag-vecdb-2026-paper): an input-regime audit of conflict detection for RAG (VecDB@VLDB 2026)
+- [grite-corpus](https://github.com/sarkar-dipankar/grite-corpus): *Before the Pull Request*, a coordination-log dataset for multi-agent coding (arXiv:2606.19616)
+
+---
+
+## How engagements work
+
+1. **[Readiness or feasibility review](https://www.neullabs.com/engagements/readiness-review)**: 1–2 weeks, fixed fee. Is this viable, and what is stopping it?
+2. **[Focused engineering sprint](https://www.neullabs.com/engagements/engineering-sprint)**: 2–6 weeks. Working code, tests and measured results against agreed acceptance criteria.
+3. **[Embedded senior AI engineering](https://www.neullabs.com/engagements/embedded-ai-engineering)**: a hands-on engineer or architect inside your team for a defined term.
+4. **[Ongoing support](https://www.neullabs.com/engagements/ongoing-support)**: upgrades, evaluation runs and reserved change capacity.
+
+---
+
+<details>
+<summary><b>Full open-source catalogue</b></summary>
+
+#### Agent stack accelerators (Python + Rust)
+| Project | What it does |
+|---|---|
+| [fast-litellm](https://github.com/neul-labs/fast-litellm) · [site ↗](https://fast-litellm.neullabs.com) | Rust acceleration for LiteLLM connection pooling and rate limiting |
+| [fast-langgraph](https://github.com/neul-labs/fast-langgraph) · [site ↗](https://fast-langgraph.neullabs.com) | Rust accelerators for LangGraph checkpoints and state |
+| [fast-crewai](https://github.com/neul-labs/fast-crewai) · [site ↗](https://fast-crewai.neullabs.com) | Drop-in acceleration for CrewAI serialization, tools and search |
+| [fast-axolotl](https://github.com/neul-labs/fast-axolotl) · [site ↗](https://fast-axolotl.neullabs.com) | Rust extensions for Axolotl fine-tuning, so large datasets don't run out of memory |
+| [fastagentic](https://github.com/neul-labs/fastagentic) · [site ↗](https://fastagentic.neullabs.com) | Production runtime for PydanticAI, LangGraph, CrewAI and LangChain agents |
+| [fastworker](https://github.com/neul-labs/fastworker) · [site ↗](https://fastworker.neullabs.com) | Python background workers with no Redis and no RabbitMQ |
+
+#### Agent infrastructure
+| Project | What it does |
+|---|---|
+| [ormai](https://github.com/neul-labs/ormai) · [site ↗](https://ormai.neullabs.com) | Safe database access for AI agents |
+| [memorg](https://github.com/neul-labs/memorg) · [site ↗](https://memorg.neullabs.com) | Memory for LLM applications |
+| [stratafs](https://github.com/neul-labs/stratafs) · [site ↗](https://stratafs.neullabs.com) | Semantic filesystem: storage that becomes a searchable knowledge base |
+| [mcp-pay](https://github.com/neul-labs/mcp-pay) · [site ↗](https://mcp-pay.neullabs.com) | Payment awareness layer for MCP |
+| [m9m](https://github.com/neul-labs/m9m) · [site ↗](https://m9m.neullabs.com) | Workflow automation in Go, an n8n alternative |
+| [agentvfs](https://github.com/tokenshore/agentvfs) · [site ↗](https://agentvfs.neullabs.com) | Workspace runtime for agents: forks, checkpoints and rollback |
+| [brat](https://github.com/tokenshore/brat) · [site ↗](https://brat.neullabs.com) | Parallel coding agents on one repo, with crash-safe state and a merge queue |
+| [ringlet](https://github.com/tokenshore/ringlet) · [site ↗](https://ringlet.neullabs.com) | One CLI for all your coding agents: profiles, credentials and cost |
+| [grite](https://github.com/tokenshore/grite) · [site ↗](https://grite.neullabs.com) | Issue tracker that lives in your repo, built for agents |
+
+#### Rust developer tools
+| Project | What it does |
+|---|---|
+| [stout](https://github.com/neul-labs/stout) · [site ↗](https://stout.neullabs.com) | Homebrew-compatible package manager, 10–100× faster for most operations |
+| [gity](https://github.com/neul-labs/gity) · [site ↗](https://gity.neullabs.com) | Makes large Git repositories feel instant |
+| [rpytest](https://github.com/neul-labs/rpytest) · [site ↗](https://rpytest.neullabs.com) | Faster pytest runs with no changes |
+| [rjest](https://github.com/neul-labs/rjest) · [site ↗](https://rjest.neullabs.com) | Jest-compatible test runner |
+| [rninja](https://github.com/neul-labs/rninja) · [site ↗](https://rninja.neullabs.com) | Drop-in Ninja replacement with caching |
+| [stkd](https://github.com/tokenshore/stkd) · [site ↗](https://stkd.neullabs.com) | Stacked diffs for GitHub and GitLab |
+| [recurl](https://github.com/neul-labs/recurl) · [site ↗](https://recurl.neullabs.com) · [rewget](https://github.com/neul-labs/rewget) | curl and wget that work everywhere |
+
+All projects are MIT or Apache-2.0 licensed and accept contributions.
+
+</details>
+
+---
 
 <div align="center">
 
-**🌟 [Regulus](https://github.com/neul-labs/regulus) · [site ↗](https://regulus.neullabs.com) — The EU & UK compliance plane for Google ADK.**
-Runtime `BasePlugin` suite encoding 10 regulations (EU AI Act, GDPR, DORA, NIS2, EHDS, UK GDPR, FCA SYSC, PRA SS1/23, PRA SS2/21, NHS DSPT) and 6 governance frameworks as runtime profiles. Hash-chained audit envelopes, PII redaction, dual-control kill switch, fail-closed data residency.
-`Java 21` · `Maven` · [regulus-ai-adk-plugins](https://central.sonatype.com/namespace/com.neullabs) · [Repo](https://github.com/neul-labs/regulus) · [site ↗](https://regulus.neullabs.com)
+**Have a pilot stuck in review, or an agent that costs too much to run?**
+[contact@neullabs.com](mailto:contact@neullabs.com) · [neullabs.com](https://www.neullabs.com)
 
 </div>
-
----
-
-## 🦀 Rust-accelerated drops-ins for Python stacks
-
-The agent stack is built on Python libraries that were never designed for production concurrency. We profile, rewrite the hot path in Rust, ship as a drop-in replacement. Your code doesn't change — it just gets faster.
-
-| Project | What it accelerates | Speedup (per the project) |
-|---|---|---|
-| [fast-litellm](https://github.com/neul-labs/fast-litellm) · [site ↗](https://fast-litellm.neullabs.com) | LiteLLM connection pooling, rate limiting | 3.2× pool, 2.8× rate limit |
-| [fast-langgraph](https://github.com/neul-labs/fast-langgraph) · [site ↗](https://fast-langgraph.neullabs.com) | LangGraph checkpoint + state management | 700× checkpoint, 10–50× state |
-| [fast-crewai](https://github.com/neul-labs/fast-crewai) · [site ↗](https://fast-crewai.neullabs.com) | CrewAI serialization, tools, DB search | 34× / 17× / 11× |
-| [fast-axolotl](https://github.com/neul-labs/fast-axolotl) · [site ↗](https://fast-axolotl.neullabs.com) | Axolotl LLM fine-tuning (dedup SHA256) | Multi-threaded, no OOM |
-| [fastworker](https://github.com/neul-labs/fastworker) · [site ↗](https://fastworker.neullabs.com) | Python background workers | No Redis. No RabbitMQ. |
-| [ormai](https://github.com/neul-labs/ormai) · [site ↗](https://ormai.neullabs.com) | Agent DB access (LangGraph / PydanticAI / SQLAlchemy / Tortoise) | Safe text-to-SQL |
-| [fastagentic](https://github.com/neul-labs/fastagentic) · [site ↗](https://fastagentic.neullabs.com) | Production runtime for PydanticAI / LangGraph / CrewAI / LangChain | Cached `run_id`, MCP server |
-
----
-
-## 🤖 Agent infrastructure
-
-| Project | Description |
-|---|---|
-| [mcp-pay](https://github.com/neul-labs/mcp-pay) · [site ↗](https://mcp-pay.neullabs.com) | Payment awareness layer for MCP (Model Context Protocol). |
-| [agentvfs](https://github.com/neul-labs/agentvfs) · [site ↗](https://agentvfs.neullabs.com) | Workspace runtime and execution boundary for AI agents. |
-| [brat](https://github.com/neul-labs/brat) · [site ↗](https://brat.neullabs.com) | Multi-agent harness for AI coding tools. Crash-safe state, parallel execution, one CLI. |
-| [ringlet](https://github.com/neul-labs/ringlet) · [site ↗](https://ringlet.neullabs.com) | One CLI to rule all your coding agents. Profile-isolated, cost-tracked. |
-| [grite](https://github.com/neul-labs/grite) · [site ↗](https://grite.neullabs.com) | The issue tracker that lives in your repo. Built for AI agents. |
-| [memorg](https://github.com/neul-labs/memorg) · [site ↗](https://memorg.neullabs.com) | Give your LLM a memory that actually works. |
-| [stratafs](https://github.com/neul-labs/stratafs) · [site ↗](https://stratafs.neullabs.com) | A semantic filesystem that turns file storage into a searchable knowledge base. |
-| [openclawOS](https://github.com/neul-labs/openclawOS) · [site ↗](https://openclawos.neullabs.com) | OS-like architecture for AI assistants with kernel-based, process-isolated applications. |
-| [openclawMU](https://github.com/neul-labs/openclawMU) · [site ↗](https://openclawmu.neullabs.com) | Multi-tenant fork of OpenClaw with strict data isolation. |
-| [openclaw-rs](https://github.com/neul-labs/openclaw-rs) · [site ↗](https://openclaw-rs.neullabs.com) | Community Rust implementation of OpenClaw. |
-| [ukkin](https://github.com/neul-labs/ukkin) · [site ↗](https://ukkin.neullabs.com) | Create AI agents on your phone that automate your daily tasks. |
-| [m9m](https://github.com/neul-labs/m9m) · [site ↗](https://m9m.neullabs.com) | The n8n alternative without the bugs — faster, more reliable workflow automation in Go. |
-
----
-
-## 🛠️ Developer tools (Rust rewrites of CLI classics)
-
-| Project | Description |
-|---|---|
-| [gity](https://github.com/neul-labs/gity) · [site ↗](https://gity.neullabs.com) | Make large Git repositories feel instant. |
-| [stout](https://github.com/neul-labs/stout) · [site ↗](https://stout.neullabs.com) | Stout is a drop-in replacement for the Homebrew CLI that's 10–100× faster for most operations. |
-| [stout-index](https://github.com/neul-labs/stout-index) | Pre-computed package index for [stout](https://github.com/neul-labs/stout) · [site ↗](https://stout.neullabs.com). |
-| [rjest](https://github.com/neul-labs/rjest) · [site ↗](https://rjest.neullabs.com) | A blazing-fast Jest-compatible test runner. 100× faster warm runs. Zero config changes. |
-| [rpytest](https://github.com/neul-labs/rpytest) · [site ↗](https://rpytest.neullabs.com) | Run your pytest suite faster. Change nothing. |
-| [rninja](https://github.com/neul-labs/rninja) · [site ↗](https://rninja.neullabs.com) | Build faster. Cache smarter. Drop-in ready (Ninja replacement). |
-| [recurl](https://github.com/neul-labs/recurl) · [site ↗](https://recurl.neullabs.com) | curl that just works. Drop-in replacement with automatic anti-bot bypass. |
-| [rewget](https://github.com/neul-labs/rewget) · [site ↗](https://rewget.neullabs.com) | wget, but it works everywhere. |
-| [stkd](https://github.com/neul-labs/stkd) · [site ↗](https://stkd.neullabs.com) | Stacked Diffs for GitHub and GitLab (Graphite-compatible). |
-
----
-
-## Why we exist
-
-The AI agent stack is built on Python libraries that were never designed for production concurrency. LiteLLM's connection pool uses stdlib locks. LangGraph checkpoints serialize through a single thread. Package managers shell out to Ruby. The result: agents that work great in a demo and fall over in production.
-
-We fix these bottlenecks one at a time: profile, rewrite the hot path in Rust, ship as a drop-in replacement. Your code doesn't change. It just gets faster.
-
-## Contributing
-
-Every project is MIT or Apache 2.0 licensed and accepts contributions. See the individual repository for setup instructions.
-
-
----
-
-## About Neul Labs
-
-**Neul Labs** builds high-performance, open-source infrastructure for AI agents — Rust-accelerated drop-in replacements for the tools agent stacks depend on. Founded to fix the production bottlenecks in the Python AI stack. All projects MIT/Apache-2.0.
-
-- 🌐 Website: https://www.neullabs.com
-- 📚 Docs: https://docs.neullabs.com
-- 💻 GitHub: https://github.com/neul-labs
-- ✉️ Contact: contact@neullabs.com
-
-## Contact
-
-[contact@neullabs.com](mailto:contact@neullabs.com) · [neullabs.com](https://www.neullabs.com) · [docs.neullabs.com](https://docs.neullabs.com)
