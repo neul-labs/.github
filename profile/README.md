@@ -49,4 +49,9 @@ All projects: **[neullabs.com/projects](https://www.neullabs.com/projects)** · 
 
 We publish the evaluation and assurance work our engagements rely on: [reproducibility of LLM evaluation conclusions](https://github.com/sarkar-dipankar/llm-evaluation-self-audit) (arXiv:2609.30074), [trustworthy LLM-as-judge for principle-based regulation](https://github.com/sarkar-dipankar/principle-bench), [risk evidence for insuring agentic processes](https://github.com/sarkar-dipankar/agent-risk-evidence) and [conflict detection in RAG](https://github.com/sarkar-dipankar/ebrag-vecdb-2026-paper) (VecDB@VLDB 2026).
 
+## Contributors
+
+<!-- contributors:start -->
+<!-- contributors:end -->
+
 <sub>Neul Labs Limited · <a href="https://www.neullabs.com/procurement">supplier information</a></sub>

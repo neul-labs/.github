@@ -1,0 +1,10 @@
+{
+  "org": "neul-labs",
+  "owners": ["dipankar"],
+  "exclude": ["claude"],
+  "exclude_repos": [],
+  "since": {},
+  "board_url": "https://github.com/orgs/neul-labs/projects/1",
+  "discussions_url": "https://github.com/orgs/neul-labs/discussions",
+  "max": 100
+}
