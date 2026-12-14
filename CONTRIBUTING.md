@@ -60,7 +60,7 @@ If you'd like ongoing guidance while you contribute, see the [Open Source Mentor
 
 ## Security issues
 
-Please do **not** report security vulnerabilities in public issues or discussions. Follow the repository's `SECURITY.md` where it has one. Otherwise, open a discussion that asks the maintainers for a private channel, without including any details of the vulnerability.
+Please do **not** report security vulnerabilities in public issues or discussions. Use private vulnerability reporting instead: open the repository's **Security** tab and choose **Report a vulnerability**. Only the maintainers can see the report, and we will work with you on a fix and a coordinated disclosure.
 
 ## Questions
 
