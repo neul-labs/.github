@@ -55,10 +55,13 @@ We publish the evaluation and assurance work our engagements rely on: [reproduci
 
 <p align="left">
 <a href="https://github.com/jhult"><img src="https://github.com/jhult.png?size=96" width="48" height="48" alt="jhult" title="jhult"></a>
-<a href="https://github.com/slyshykO"><img src="https://github.com/slyshykO.png?size=96" width="48" height="48" alt="slyshykO" title="slyshykO"></a>
-<a href="https://github.com/jean-humann"><img src="https://github.com/jean-humann.png?size=96" width="48" height="48" alt="jean-humann" title="jean-humann"></a>
-<a href="https://github.com/abhicris"><img src="https://github.com/abhicris.png?size=96" width="48" height="48" alt="abhicris" title="abhicris"></a>
 <a href="https://github.com/BlackYuriJDU"><img src="https://github.com/BlackYuriJDU.png?size=96" width="48" height="48" alt="BlackYuriJDU" title="BlackYuriJDU"></a>
+<a href="https://github.com/slyshykO"><img src="https://github.com/slyshykO.png?size=96" width="48" height="48" alt="slyshykO" title="slyshykO"></a>
+<a href="https://github.com/rodrigogomesantos"><img src="https://github.com/rodrigogomesantos.png?size=96" width="48" height="48" alt="rodrigogomesantos" title="rodrigogomesantos"></a>
+<a href="https://github.com/jean-humann"><img src="https://github.com/jean-humann.png?size=96" width="48" height="48" alt="jean-humann" title="jean-humann"></a>
+<a href="https://github.com/bhodgens"><img src="https://github.com/bhodgens.png?size=96" width="48" height="48" alt="bhodgens" title="bhodgens"></a>
+<a href="https://github.com/abhicris"><img src="https://github.com/abhicris.png?size=96" width="48" height="48" alt="abhicris" title="abhicris"></a>
+<a href="https://github.com/shihchengwei-lab"><img src="https://github.com/shihchengwei-lab.png?size=96" width="48" height="48" alt="shihchengwei-lab" title="shihchengwei-lab"></a>
 <a href="https://github.com/ArturTanona"><img src="https://github.com/ArturTanona.png?size=96" width="48" height="48" alt="ArturTanona" title="ArturTanona"></a>
 <a href="https://github.com/alexted"><img src="https://github.com/alexted.png?size=96" width="48" height="48" alt="alexted" title="alexted"></a>
 <a href="https://github.com/sibelius"><img src="https://github.com/sibelius.png?size=96" width="48" height="48" alt="sibelius" title="sibelius"></a>
@@ -66,8 +69,6 @@ We publish the evaluation and assurance work our engagements rely on: [reproduci
 <a href="https://github.com/matdmul"><img src="https://github.com/matdmul.png?size=96" width="48" height="48" alt="matdmul" title="matdmul"></a>
 <a href="https://github.com/izhanworks"><img src="https://github.com/izhanworks.png?size=96" width="48" height="48" alt="izhanworks" title="izhanworks"></a>
 <a href="https://github.com/denzuko"><img src="https://github.com/denzuko.png?size=96" width="48" height="48" alt="denzuko" title="denzuko"></a>
-<a href="https://github.com/rodrigogomesantos"><img src="https://github.com/rodrigogomesantos.png?size=96" width="48" height="48" alt="rodrigogomesantos" title="rodrigogomesantos"></a>
-<a href="https://github.com/bhodgens"><img src="https://github.com/bhodgens.png?size=96" width="48" height="48" alt="bhodgens" title="bhodgens"></a>
 <a href="https://github.com/Uday-deshmukh1"><img src="https://github.com/Uday-deshmukh1.png?size=96" width="48" height="48" alt="Uday-deshmukh1" title="Uday-deshmukh1"></a>
 </p>
 
