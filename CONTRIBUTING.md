@@ -58,6 +58,10 @@ Pull requests written with the help of a coding agent are welcome. You are respo
 
 If you'd like ongoing guidance while you contribute, see the [Open Source Mentorship Programme](https://github.com/orgs/neul-labs/discussions/1).
 
+## Becoming a member
+
+People who contribute regularly (for example several merged pull requests, or sustained help with reviews and issues) are invited to join the organisation's **Contributors** team. Members of the team get triage access to the public repositories, so they can label and close issues, request reviews and help steer pull requests. Membership is a thank-you, not an obligation, and you can leave at any time. Once you accept, you can choose to show your membership publicly on the organisation page.
+
 ## Security issues
 
 Please do **not** report security vulnerabilities in public issues or discussions. Use private vulnerability reporting instead: open the repository's **Security** tab and choose **Report a vulnerability**. Only the maintainers can see the report, and we will work with you on a fix and a coordinated disclosure.
