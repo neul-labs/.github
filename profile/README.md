@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>Production AI that passes review, and pays its way.</b><br>
+<p align="center"><b>Production AI that passes review.</b><br>
 Senior engineers for regulated teams. We build agents in Python and Rust on Azure, Google Cloud and AWS.</p>
 
 <p align="center">
@@ -17,19 +17,19 @@ Senior engineers for regulated teams. We build agents in Python and Rust on Azur
 
 ---
 
-In banks, insurers, health and the public sector, AI rarely stalls on the model. It stalls in **model-risk, privacy and security review**, or when the **running cost** breaks the business case. **Neul Labs** engineers for both, in the frameworks and the cloud you already run, and publishes the code that shows how.
+In banks, insurers, health and the public sector, AI rarely stalls on the model. It stalls in **model-risk, privacy and security review**. **Neul Labs** engineers for that review, in the frameworks and the cloud you already run, and publishes the code that shows how.
 
 ### What we're hired for
 
 | service | what you get | built on |
 |---|---|---|
-| **[Python AI engineering](https://www.neullabs.com/services/python-ai-engineering)** | Agents that are slow, flaky or expensive in production, fixed by engineers who maintain accelerators for the frameworks themselves. | LangGraph · LangChain · CrewAI · PydanticAI · LiteLLM · ADK |
+| **[Python AI engineering](https://www.neullabs.com/services/python-ai-engineering)** | Agents that are slow or flaky in production, fixed by engineers who maintain accelerators for the frameworks themselves. | LangGraph · LangChain · CrewAI · PydanticAI · LiteLLM · ADK |
 | **[Cloud-native agents](https://www.neullabs.com/services/cloud-agents)** | Agents inside your tenancy, identity, network, regions and logging, so your cloud security review can approve them. | Azure AI Foundry · Vertex AI · Amazon Bedrock |
 | **[Voice agents](https://www.neullabs.com/services/voice-agents)** | First-line call handling with barge-in, human handoff and call-level audit, in the cloud or on-premises. | SIP · Twilio · Amazon Connect · Genesys |
-| **[AI integration architecture](https://www.neullabs.com/services/ai-integration-architecture)** | Governed agent access to core systems: identity, approvals, audit and cost attribution that every team reuses. | MCP · A2A · SAP · Oracle · Microsoft 365 |
+| **[AI integration architecture](https://www.neullabs.com/services/ai-integration-architecture)** | Governed agent access to core systems: identity, approvals and audit that every team reuses. | MCP · A2A · SAP · Oracle · Microsoft 365 |
 | **[Rust engineering](https://www.neullabs.com/services/rust-engineering)** | Latency-critical services, PyO3 extensions that speed up Python, and Rust team uplift. | Rust · Tokio · PyO3 · Axum |
 
-First step: a fixed-fee **[readiness review](https://www.neullabs.com/engagements/readiness-review)** (£3,000–£6,000, 1–2 weeks) covering evidence gaps, an evaluation plan and a cost baseline.
+First step: a **[readiness review](https://www.neullabs.com/engagements/readiness-review)** (1–2 weeks) covering evidence gaps and an evaluation plan.
 
 ### Open source we maintain
 
