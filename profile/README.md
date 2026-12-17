@@ -58,10 +58,13 @@ We publish the evaluation and assurance work our engagements rely on: [reproduci
 <a href="https://github.com/BlackYuriJDU"><img src="https://github.com/BlackYuriJDU.png?size=96" width="48" height="48" alt="BlackYuriJDU" title="BlackYuriJDU"></a>
 <a href="https://github.com/Christiansada"><img src="https://github.com/Christiansada.png?size=96" width="48" height="48" alt="Christiansada" title="Christiansada"></a>
 <a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
+<a href="https://github.com/ifaizk5"><img src="https://github.com/ifaizk5.png?size=96" width="48" height="48" alt="ifaizk5" title="ifaizk5"></a>
 <a href="https://github.com/lutchh"><img src="https://github.com/lutchh.png?size=96" width="48" height="48" alt="lutchh" title="lutchh"></a>
 <a href="https://github.com/slyshykO"><img src="https://github.com/slyshykO.png?size=96" width="48" height="48" alt="slyshykO" title="slyshykO"></a>
 <a href="https://github.com/mohseen28"><img src="https://github.com/mohseen28.png?size=96" width="48" height="48" alt="mohseen28" title="mohseen28"></a>
 <a href="https://github.com/Moaz-Khur"><img src="https://github.com/Moaz-Khur.png?size=96" width="48" height="48" alt="Moaz-Khur" title="Moaz-Khur"></a>
+<a href="https://github.com/WTFitsmemyself"><img src="https://github.com/WTFitsmemyself.png?size=96" width="48" height="48" alt="WTFitsmemyself" title="WTFitsmemyself"></a>
+<a href="https://github.com/redwing509"><img src="https://github.com/redwing509.png?size=96" width="48" height="48" alt="redwing509" title="redwing509"></a>
 <a href="https://github.com/rodrigogomesantos"><img src="https://github.com/rodrigogomesantos.png?size=96" width="48" height="48" alt="rodrigogomesantos" title="rodrigogomesantos"></a>
 <a href="https://github.com/bhodgens"><img src="https://github.com/bhodgens.png?size=96" width="48" height="48" alt="bhodgens" title="bhodgens"></a>
 <a href="https://github.com/jean-humann"><img src="https://github.com/jean-humann.png?size=96" width="48" height="48" alt="jean-humann" title="jean-humann"></a>
@@ -70,18 +73,20 @@ We publish the evaluation and assurance work our engagements rely on: [reproduci
 <a href="https://github.com/ShashankS1011"><img src="https://github.com/ShashankS1011.png?size=96" width="48" height="48" alt="ShashankS1011" title="ShashankS1011"></a>
 <a href="https://github.com/ziyad455"><img src="https://github.com/ziyad455.png?size=96" width="48" height="48" alt="ziyad455" title="ziyad455"></a>
 <a href="https://github.com/ahmed-145"><img src="https://github.com/ahmed-145.png?size=96" width="48" height="48" alt="ahmed-145" title="ahmed-145"></a>
-<a href="https://github.com/WTFitsmemyself"><img src="https://github.com/WTFitsmemyself.png?size=96" width="48" height="48" alt="WTFitsmemyself" title="WTFitsmemyself"></a>
-<a href="https://github.com/ifaizk5"><img src="https://github.com/ifaizk5.png?size=96" width="48" height="48" alt="ifaizk5" title="ifaizk5"></a>
 <a href="https://github.com/ARaggedyHeart"><img src="https://github.com/ARaggedyHeart.png?size=96" width="48" height="48" alt="ARaggedyHeart" title="ARaggedyHeart"></a>
 <a href="https://github.com/elemidedaniel"><img src="https://github.com/elemidedaniel.png?size=96" width="48" height="48" alt="elemidedaniel" title="elemidedaniel"></a>
 <a href="https://github.com/exitliqllm"><img src="https://github.com/exitliqllm.png?size=96" width="48" height="48" alt="exitliqllm" title="exitliqllm"></a>
 <a href="https://github.com/sajdakabir"><img src="https://github.com/sajdakabir.png?size=96" width="48" height="48" alt="sajdakabir" title="sajdakabir"></a>
+<a href="https://github.com/PusparghyaX"><img src="https://github.com/PusparghyaX.png?size=96" width="48" height="48" alt="PusparghyaX" title="PusparghyaX"></a>
+<a href="https://github.com/arin30"><img src="https://github.com/arin30.png?size=96" width="48" height="48" alt="arin30" title="arin30"></a>
+<a href="https://github.com/easedai"><img src="https://github.com/easedai.png?size=96" width="48" height="48" alt="easedai" title="easedai"></a>
 <a href="https://github.com/abhicris"><img src="https://github.com/abhicris.png?size=96" width="48" height="48" alt="abhicris" title="abhicris"></a>
 <a href="https://github.com/ArturTanona"><img src="https://github.com/ArturTanona.png?size=96" width="48" height="48" alt="ArturTanona" title="ArturTanona"></a>
 <a href="https://github.com/sibelius"><img src="https://github.com/sibelius.png?size=96" width="48" height="48" alt="sibelius" title="sibelius"></a>
 <a href="https://github.com/mbeato"><img src="https://github.com/mbeato.png?size=96" width="48" height="48" alt="mbeato" title="mbeato"></a>
 <a href="https://github.com/matdmul"><img src="https://github.com/matdmul.png?size=96" width="48" height="48" alt="matdmul" title="matdmul"></a>
 <a href="https://github.com/izhanworks"><img src="https://github.com/izhanworks.png?size=96" width="48" height="48" alt="izhanworks" title="izhanworks"></a>
+<a href="https://github.com/kristianalbertyn-svg"><img src="https://github.com/kristianalbertyn-svg.png?size=96" width="48" height="48" alt="kristianalbertyn-svg" title="kristianalbertyn-svg"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/neul-labs/projects/1) or say hello in [Discussions](https://github.com/orgs/neul-labs/discussions).
