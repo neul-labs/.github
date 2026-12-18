@@ -86,7 +86,6 @@ We publish the evaluation and assurance work our engagements rely on: [reproduci
 <a href="https://github.com/mbeato"><img src="https://github.com/mbeato.png?size=96" width="48" height="48" alt="mbeato" title="mbeato"></a>
 <a href="https://github.com/matdmul"><img src="https://github.com/matdmul.png?size=96" width="48" height="48" alt="matdmul" title="matdmul"></a>
 <a href="https://github.com/izhanworks"><img src="https://github.com/izhanworks.png?size=96" width="48" height="48" alt="izhanworks" title="izhanworks"></a>
-<a href="https://github.com/kristianalbertyn-svg"><img src="https://github.com/kristianalbertyn-svg.png?size=96" width="48" height="48" alt="kristianalbertyn-svg" title="kristianalbertyn-svg"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/neul-labs/projects/1) or say hello in [Discussions](https://github.com/orgs/neul-labs/discussions).
