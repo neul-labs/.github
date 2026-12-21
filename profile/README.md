@@ -35,8 +35,6 @@ First step: a **[readiness review](https://www.neullabs.com/engagements/readines
 
 | project | what it does |
 |---|---|
-| **[Regulus](https://github.com/esploro-group/regulus)** | EU and UK compliance plane for Google ADK: hash-chained audit, PII redaction, kill switch and residency, with runtime profiles for 10 regulations including the EU AI Act, DORA, FCA SYSC and PRA SS1/23. |
-| **[closegate](https://github.com/esploro-group/closegate)** | One policy gate for every write a finance agent makes: segregation of duties, materiality rules and human sign-off. |
 | **[ormai](https://github.com/neul-labs/ormai)** | Give agents database access without the risk: scoped, policy-checked and audited. |
 | **[fast-langgraph](https://github.com/neul-labs/fast-langgraph)** · **[fast-litellm](https://github.com/neul-labs/fast-litellm)** · **[fast-crewai](https://github.com/neul-labs/fast-crewai)** | Rust accelerators for the hot paths of the Python agent stack. |
 | **[fastagentic](https://github.com/neul-labs/fastagentic)** | Production runtime for PydanticAI, LangGraph, CrewAI and LangChain agents. |
