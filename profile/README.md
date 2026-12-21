@@ -51,6 +51,8 @@ We publish the evaluation and assurance work our engagements rely on: [reproduci
 
 ## Contributors
 
+Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/neul-labs/talent) so clients and employers can find your work.
+
 <!-- contributors:start -->
 
 <p align="left">
