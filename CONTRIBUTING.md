@@ -20,11 +20,23 @@ Labels tell you how ready an issue is for outside help:
 | `help wanted` | The maintainers would welcome a contribution. |
 | `agent-ready` | The issue names the files involved and has clear "Done when" criteria, so a coding agent (or a person who likes a precise brief) can pick it up. |
 
+Every issue also carries one `track: …` label, so you can follow a kind of work across repositories. Each track has a thread in Discussions with live links to its open tickets and hand-picked starter, next and stretch picks; start from [Pick a track](https://github.com/orgs/neul-labs/discussions/16).
+
+| track | repositories |
+|---|---|
+| [`track: agent-frameworks`](https://github.com/orgs/neul-labs/discussions/9) | fast-langgraph, fast-litellm, fast-crewai, fastagentic |
+| [`track: rust-performance`](https://github.com/orgs/neul-labs/discussions/10) | PyO3 extensions and Rust hot paths in the fast-* accelerators |
+| [`track: developer-tools`](https://github.com/orgs/neul-labs/discussions/11) | stout, rpytest, rjest, gity, recurl, rewget, rninja |
+| [`track: workflow-automation`](https://github.com/orgs/neul-labs/discussions/12) | m9m |
+| [`track: agent-infra`](https://github.com/orgs/neul-labs/discussions/13) | ormai, memorg, mcp-pay, stratafs, fastworker |
+| [`track: ml-training`](https://github.com/orgs/neul-labs/discussions/14) | fast-axolotl |
+| [`track: docs-and-content`](https://github.com/orgs/neul-labs/discussions/15) | docs and examples everywhere, and the awesome lists |
+
 Some issues are deliberately left without these labels. They usually need a decision from the maintainers or access to release credentials.
 
 Before you start:
 
-1. **Comment on the issue to claim it**, so nobody duplicates the work. If you go quiet for a couple of weeks, someone else may pick it up.
+1. **Comment on the issue to claim it** ("I'd like to take this"), so nobody duplicates the work. Hold one claim at a time. A claim with no activity for 7 days is released, so someone else can pick it up.
 2. If the issue is unclear, or you want to take a different approach, ask in the issue first.
 3. For larger changes or new features, open a discussion in the repository's **Ideas** category before writing code.
 
@@ -48,11 +60,15 @@ Before you start:
 - Small PRs are reviewed faster than large ones.
 - Do not edit benchmark figures or performance claims without a reproducible benchmark to back them.
 
-Every pull request gets a review from the maintainer. Contributors are credited in release notes.
+Every pull request gets a review from the maintainer. Contributors are credited in release notes and on the contributor wall on the [neul-labs profile](https://github.com/neul-labs).
 
 ### Agent-assisted contributions
 
 Pull requests written with the help of a coding agent are welcome. You are responsible for the change: read it, understand it, run the tests, and be ready to answer review questions about it. Mention in the PR that an agent helped.
+
+## Get hired for your work here
+
+Once a pull request of yours has merged in a public neul-labs repository, you can add a page to [neul-labs/talent](https://github.com/neul-labs/talent): a directory of people who have shipped neul-labs work, each linked to their merged pull requests. See its [JOINING.md](https://github.com/neul-labs/talent/blob/main/JOINING.md). A page there is separate from team membership below.
 
 ## Mentorship
 

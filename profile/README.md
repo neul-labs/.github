@@ -43,6 +43,14 @@ First step: a **[readiness review](https://www.neullabs.com/engagements/readines
 
 All projects: **[neullabs.com/projects](https://www.neullabs.com/projects)** · MIT or Apache-2.0.
 
+### Pick a track
+
+Seven contributor paths, each with live links to open tickets: [agent frameworks](https://github.com/orgs/neul-labs/discussions/9) · [Rust performance](https://github.com/orgs/neul-labs/discussions/10) · [developer tools](https://github.com/orgs/neul-labs/discussions/11) · [workflow automation](https://github.com/orgs/neul-labs/discussions/12) · [agent infrastructure](https://github.com/orgs/neul-labs/discussions/13) · [ML training](https://github.com/orgs/neul-labs/discussions/14) · [docs and content](https://github.com/orgs/neul-labs/discussions/15). Start with a [good first issue](https://github.com/search?q=org%3Aneul-labs+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues), or one labelled [`agent-ready`](https://github.com/search?q=org%3Aneul-labs+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues) if you work with a coding agent. More in [Pick a track](https://github.com/orgs/neul-labs/discussions/16) and [CONTRIBUTING.md](https://github.com/neul-labs/.github/blob/main/CONTRIBUTING.md).
+
+### neul-labs talent
+
+Merged a pull request here? Add a page to **[neul-labs/talent](https://github.com/neul-labs/talent)**: a directory of people who have shipped neul-labs work, each linked to their merged PRs, so people hiring can read the work. Hiring? [Post a role](https://github.com/neul-labs/talent/issues/new?template=role.yml). After four merged PRs, you're invited to the Contributors team.
+
 ## Contributors
 
 <!-- contributors:start -->
