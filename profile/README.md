@@ -58,24 +58,27 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <p align="left">
 <a href="https://github.com/jhult"><img src="https://github.com/jhult.png?size=96" width="48" height="48" alt="jhult" title="jhult"></a>
 <a href="https://github.com/BlackYuriJDU"><img src="https://github.com/BlackYuriJDU.png?size=96" width="48" height="48" alt="BlackYuriJDU" title="BlackYuriJDU"></a>
-<a href="https://github.com/Boulea7"><img src="https://github.com/Boulea7.png?size=96" width="48" height="48" alt="Boulea7" title="Boulea7"></a>
 <a href="https://github.com/ifaizk5"><img src="https://github.com/ifaizk5.png?size=96" width="48" height="48" alt="ifaizk5" title="ifaizk5"></a>
+<a href="https://github.com/Boulea7"><img src="https://github.com/Boulea7.png?size=96" width="48" height="48" alt="Boulea7" title="Boulea7"></a>
 <a href="https://github.com/Christiansada"><img src="https://github.com/Christiansada.png?size=96" width="48" height="48" alt="Christiansada" title="Christiansada"></a>
 <a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
 <a href="https://github.com/lutchh"><img src="https://github.com/lutchh.png?size=96" width="48" height="48" alt="lutchh" title="lutchh"></a>
 <a href="https://github.com/slyshykO"><img src="https://github.com/slyshykO.png?size=96" width="48" height="48" alt="slyshykO" title="slyshykO"></a>
 <a href="https://github.com/MeHalogen"><img src="https://github.com/MeHalogen.png?size=96" width="48" height="48" alt="MeHalogen" title="MeHalogen"></a>
 <a href="https://github.com/RishiGoswami-code"><img src="https://github.com/RishiGoswami-code.png?size=96" width="48" height="48" alt="RishiGoswami-code" title="RishiGoswami-code"></a>
+<a href="https://github.com/Paradoxicaly"><img src="https://github.com/Paradoxicaly.png?size=96" width="48" height="48" alt="Paradoxicaly" title="Paradoxicaly"></a>
 <a href="https://github.com/ShashankS1011"><img src="https://github.com/ShashankS1011.png?size=96" width="48" height="48" alt="ShashankS1011" title="ShashankS1011"></a>
+<a href="https://github.com/mohseen28"><img src="https://github.com/mohseen28.png?size=96" width="48" height="48" alt="mohseen28" title="mohseen28"></a>
 <a href="https://github.com/Moaz-Khur"><img src="https://github.com/Moaz-Khur.png?size=96" width="48" height="48" alt="Moaz-Khur" title="Moaz-Khur"></a>
 <a href="https://github.com/PusparghyaX"><img src="https://github.com/PusparghyaX.png?size=96" width="48" height="48" alt="PusparghyaX" title="PusparghyaX"></a>
 <a href="https://github.com/easedai"><img src="https://github.com/easedai.png?size=96" width="48" height="48" alt="easedai" title="easedai"></a>
 <a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
 <a href="https://github.com/bhodgens"><img src="https://github.com/bhodgens.png?size=96" width="48" height="48" alt="bhodgens" title="bhodgens"></a>
-<a href="https://github.com/mohseen28"><img src="https://github.com/mohseen28.png?size=96" width="48" height="48" alt="mohseen28" title="mohseen28"></a>
 <a href="https://github.com/ziyad455"><img src="https://github.com/ziyad455.png?size=96" width="48" height="48" alt="ziyad455" title="ziyad455"></a>
 <a href="https://github.com/WTFitsmemyself"><img src="https://github.com/WTFitsmemyself.png?size=96" width="48" height="48" alt="WTFitsmemyself" title="WTFitsmemyself"></a>
 <a href="https://github.com/redwing509"><img src="https://github.com/redwing509.png?size=96" width="48" height="48" alt="redwing509" title="redwing509"></a>
+<a href="https://github.com/MhDTam"><img src="https://github.com/MhDTam.png?size=96" width="48" height="48" alt="MhDTam" title="MhDTam"></a>
+<a href="https://github.com/shubhansh13"><img src="https://github.com/shubhansh13.png?size=96" width="48" height="48" alt="shubhansh13" title="shubhansh13"></a>
 <a href="https://github.com/rodrigogomesantos"><img src="https://github.com/rodrigogomesantos.png?size=96" width="48" height="48" alt="rodrigogomesantos" title="rodrigogomesantos"></a>
 <a href="https://github.com/jean-humann"><img src="https://github.com/jean-humann.png?size=96" width="48" height="48" alt="jean-humann" title="jean-humann"></a>
 <a href="https://github.com/shihchengwei-lab"><img src="https://github.com/shihchengwei-lab.png?size=96" width="48" height="48" alt="shihchengwei-lab" title="shihchengwei-lab"></a>
@@ -96,13 +99,15 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/fosterstack-admin"><img src="https://github.com/fosterstack-admin.png?size=96" width="48" height="48" alt="fosterstack-admin" title="fosterstack-admin"></a>
 <a href="https://github.com/Pybsama"><img src="https://github.com/Pybsama.png?size=96" width="48" height="48" alt="Pybsama" title="Pybsama"></a>
 <a href="https://github.com/jay23606"><img src="https://github.com/jay23606.png?size=96" width="48" height="48" alt="jay23606" title="jay23606"></a>
+<a href="https://github.com/Lazorisnotgood"><img src="https://github.com/Lazorisnotgood.png?size=96" width="48" height="48" alt="Lazorisnotgood" title="Lazorisnotgood"></a>
+<a href="https://github.com/mitaliudani"><img src="https://github.com/mitaliudani.png?size=96" width="48" height="48" alt="mitaliudani" title="mitaliudani"></a>
+<a href="https://github.com/Vuap12"><img src="https://github.com/Vuap12.png?size=96" width="48" height="48" alt="Vuap12" title="Vuap12"></a>
 <a href="https://github.com/abhicris"><img src="https://github.com/abhicris.png?size=96" width="48" height="48" alt="abhicris" title="abhicris"></a>
 <a href="https://github.com/ArturTanona"><img src="https://github.com/ArturTanona.png?size=96" width="48" height="48" alt="ArturTanona" title="ArturTanona"></a>
 <a href="https://github.com/sibelius"><img src="https://github.com/sibelius.png?size=96" width="48" height="48" alt="sibelius" title="sibelius"></a>
 <a href="https://github.com/mbeato"><img src="https://github.com/mbeato.png?size=96" width="48" height="48" alt="mbeato" title="mbeato"></a>
 <a href="https://github.com/matdmul"><img src="https://github.com/matdmul.png?size=96" width="48" height="48" alt="matdmul" title="matdmul"></a>
 <a href="https://github.com/izhanworks"><img src="https://github.com/izhanworks.png?size=96" width="48" height="48" alt="izhanworks" title="izhanworks"></a>
-<a href="https://github.com/Paradoxicaly"><img src="https://github.com/Paradoxicaly.png?size=96" width="48" height="48" alt="Paradoxicaly" title="Paradoxicaly"></a>
 <a href="https://github.com/blackdarkapp-coder"><img src="https://github.com/blackdarkapp-coder.png?size=96" width="48" height="48" alt="blackdarkapp-coder" title="blackdarkapp-coder"></a>
 </p>
 
