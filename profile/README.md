@@ -53,6 +53,8 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 
 ## Contributors
 
+Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/neul-labs/talent) so clients and employers can find your work.
+
 <!-- contributors:start -->
 
 <p align="left">
