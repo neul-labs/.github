@@ -63,9 +63,9 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/MhDTam"><img src="https://github.com/MhDTam.png?size=96" width="48" height="48" alt="MhDTam" title="MhDTam"></a>
 <a href="https://github.com/Boulea7"><img src="https://github.com/Boulea7.png?size=96" width="48" height="48" alt="Boulea7" title="Boulea7"></a>
 <a href="https://github.com/aaditya755"><img src="https://github.com/aaditya755.png?size=96" width="48" height="48" alt="aaditya755" title="aaditya755"></a>
+<a href="https://github.com/PusparghyaX"><img src="https://github.com/PusparghyaX.png?size=96" width="48" height="48" alt="PusparghyaX" title="PusparghyaX"></a>
 <a href="https://github.com/Christiansada"><img src="https://github.com/Christiansada.png?size=96" width="48" height="48" alt="Christiansada" title="Christiansada"></a>
 <a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
-<a href="https://github.com/PusparghyaX"><img src="https://github.com/PusparghyaX.png?size=96" width="48" height="48" alt="PusparghyaX" title="PusparghyaX"></a>
 <a href="https://github.com/Vuap12"><img src="https://github.com/Vuap12.png?size=96" width="48" height="48" alt="Vuap12" title="Vuap12"></a>
 <a href="https://github.com/lutchh"><img src="https://github.com/lutchh.png?size=96" width="48" height="48" alt="lutchh" title="lutchh"></a>
 <a href="https://github.com/slyshykO"><img src="https://github.com/slyshykO.png?size=96" width="48" height="48" alt="slyshykO" title="slyshykO"></a>
@@ -150,6 +150,8 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/prince-sibs"><img src="https://github.com/prince-sibs.png?size=96" width="48" height="48" alt="prince-sibs" title="prince-sibs"></a>
 <a href="https://github.com/eliasblume"><img src="https://github.com/eliasblume.png?size=96" width="48" height="48" alt="eliasblume" title="eliasblume"></a>
 <a href="https://github.com/Jineshgoud"><img src="https://github.com/Jineshgoud.png?size=96" width="48" height="48" alt="Jineshgoud" title="Jineshgoud"></a>
+<a href="https://github.com/dev-fin-crypto"><img src="https://github.com/dev-fin-crypto.png?size=96" width="48" height="48" alt="dev-fin-crypto" title="dev-fin-crypto"></a>
+<a href="https://github.com/joinwell52-AI"><img src="https://github.com/joinwell52-AI.png?size=96" width="48" height="48" alt="joinwell52-AI" title="joinwell52-AI"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/neul-labs/projects/1) or say hello in [Discussions](https://github.com/orgs/neul-labs/discussions).
