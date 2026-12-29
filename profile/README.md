@@ -81,6 +81,7 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/Aarpit688"><img src="https://github.com/Aarpit688.png?size=96" width="48" height="48" alt="Aarpit688" title="Aarpit688"></a>
 <a href="https://github.com/Brilliancoder"><img src="https://github.com/Brilliancoder.png?size=96" width="48" height="48" alt="Brilliancoder" title="Brilliancoder"></a>
 <a href="https://github.com/sarankumar1325"><img src="https://github.com/sarankumar1325.png?size=96" width="48" height="48" alt="sarankumar1325" title="sarankumar1325"></a>
+<a href="https://github.com/annantsharmaa"><img src="https://github.com/annantsharmaa.png?size=96" width="48" height="48" alt="annantsharmaa" title="annantsharmaa"></a>
 <a href="https://github.com/shivam-self"><img src="https://github.com/shivam-self.png?size=96" width="48" height="48" alt="shivam-self" title="shivam-self"></a>
 <a href="https://github.com/JeevAnand313"><img src="https://github.com/JeevAnand313.png?size=96" width="48" height="48" alt="JeevAnand313" title="JeevAnand313"></a>
 <a href="https://github.com/bhodgens"><img src="https://github.com/bhodgens.png?size=96" width="48" height="48" alt="bhodgens" title="bhodgens"></a>
@@ -91,10 +92,11 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/LoveMiku831"><img src="https://github.com/LoveMiku831.png?size=96" width="48" height="48" alt="LoveMiku831" title="LoveMiku831"></a>
 <a href="https://github.com/rudra-swnt-12"><img src="https://github.com/rudra-swnt-12.png?size=96" width="48" height="48" alt="rudra-swnt-12" title="rudra-swnt-12"></a>
 <a href="https://github.com/zakehowell"><img src="https://github.com/zakehowell.png?size=96" width="48" height="48" alt="zakehowell" title="zakehowell"></a>
-<a href="https://github.com/annantsharmaa"><img src="https://github.com/annantsharmaa.png?size=96" width="48" height="48" alt="annantsharmaa" title="annantsharmaa"></a>
 <a href="https://github.com/osamaPY"><img src="https://github.com/osamaPY.png?size=96" width="48" height="48" alt="osamaPY" title="osamaPY"></a>
 <a href="https://github.com/minutechreview"><img src="https://github.com/minutechreview.png?size=96" width="48" height="48" alt="minutechreview" title="minutechreview"></a>
 <a href="https://github.com/prathammm16"><img src="https://github.com/prathammm16.png?size=96" width="48" height="48" alt="prathammm16" title="prathammm16"></a>
+<a href="https://github.com/onkardongare"><img src="https://github.com/onkardongare.png?size=96" width="48" height="48" alt="onkardongare" title="onkardongare"></a>
+<a href="https://github.com/Ayan645"><img src="https://github.com/Ayan645.png?size=96" width="48" height="48" alt="Ayan645" title="Ayan645"></a>
 <a href="https://github.com/marcelobregoli"><img src="https://github.com/marcelobregoli.png?size=96" width="48" height="48" alt="marcelobregoli" title="marcelobregoli"></a>
 <a href="https://github.com/neilmorse"><img src="https://github.com/neilmorse.png?size=96" width="48" height="48" alt="neilmorse" title="neilmorse"></a>
 <a href="https://github.com/Jay-736-Github"><img src="https://github.com/Jay-736-Github.png?size=96" width="48" height="48" alt="Jay-736-Github" title="Jay-736-Github"></a>
@@ -133,9 +135,7 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/kemppelinvestments-del"><img src="https://github.com/kemppelinvestments-del.png?size=96" width="48" height="48" alt="kemppelinvestments-del" title="kemppelinvestments-del"></a>
 <a href="https://github.com/junhongli674-create"><img src="https://github.com/junhongli674-create.png?size=96" width="48" height="48" alt="junhongli674-create" title="junhongli674-create"></a>
 <a href="https://github.com/sdm0p"><img src="https://github.com/sdm0p.png?size=96" width="48" height="48" alt="sdm0p" title="sdm0p"></a>
-<a href="https://github.com/onkardongare"><img src="https://github.com/onkardongare.png?size=96" width="48" height="48" alt="onkardongare" title="onkardongare"></a>
 <a href="https://github.com/codewithshreyasshetty"><img src="https://github.com/codewithshreyasshetty.png?size=96" width="48" height="48" alt="codewithshreyasshetty" title="codewithshreyasshetty"></a>
-<a href="https://github.com/Ayan645"><img src="https://github.com/Ayan645.png?size=96" width="48" height="48" alt="Ayan645" title="Ayan645"></a>
 <a href="https://github.com/krisnaparahita"><img src="https://github.com/krisnaparahita.png?size=96" width="48" height="48" alt="krisnaparahita" title="krisnaparahita"></a>
 <a href="https://github.com/raagakarumanchi"><img src="https://github.com/raagakarumanchi.png?size=96" width="48" height="48" alt="raagakarumanchi" title="raagakarumanchi"></a>
 <a href="https://github.com/al-global-tech"><img src="https://github.com/al-global-tech.png?size=96" width="48" height="48" alt="al-global-tech" title="al-global-tech"></a>
