@@ -77,6 +77,7 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/mohseen28"><img src="https://github.com/mohseen28.png?size=96" width="48" height="48" alt="mohseen28" title="mohseen28"></a>
 <a href="https://github.com/Moaz-Khur"><img src="https://github.com/Moaz-Khur.png?size=96" width="48" height="48" alt="Moaz-Khur" title="Moaz-Khur"></a>
 <a href="https://github.com/easedai"><img src="https://github.com/easedai.png?size=96" width="48" height="48" alt="easedai" title="easedai"></a>
+<a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
 <a href="https://github.com/jay23606"><img src="https://github.com/jay23606.png?size=96" width="48" height="48" alt="jay23606" title="jay23606"></a>
 <a href="https://github.com/Aarpit688"><img src="https://github.com/Aarpit688.png?size=96" width="48" height="48" alt="Aarpit688" title="Aarpit688"></a>
 <a href="https://github.com/Brilliancoder"><img src="https://github.com/Brilliancoder.png?size=96" width="48" height="48" alt="Brilliancoder" title="Brilliancoder"></a>
