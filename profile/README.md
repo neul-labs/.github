@@ -84,6 +84,7 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/sarankumar1325"><img src="https://github.com/sarankumar1325.png?size=96" width="48" height="48" alt="sarankumar1325" title="sarankumar1325"></a>
 <a href="https://github.com/annantsharmaa"><img src="https://github.com/annantsharmaa.png?size=96" width="48" height="48" alt="annantsharmaa" title="annantsharmaa"></a>
 <a href="https://github.com/shivam-self"><img src="https://github.com/shivam-self.png?size=96" width="48" height="48" alt="shivam-self" title="shivam-self"></a>
+<a href="https://github.com/humoge7502"><img src="https://github.com/humoge7502.png?size=96" width="48" height="48" alt="humoge7502" title="humoge7502"></a>
 <a href="https://github.com/bhodgens"><img src="https://github.com/bhodgens.png?size=96" width="48" height="48" alt="bhodgens" title="bhodgens"></a>
 <a href="https://github.com/ziyad455"><img src="https://github.com/ziyad455.png?size=96" width="48" height="48" alt="ziyad455" title="ziyad455"></a>
 <a href="https://github.com/WTFitsmemyself"><img src="https://github.com/WTFitsmemyself.png?size=96" width="48" height="48" alt="WTFitsmemyself" title="WTFitsmemyself"></a>
@@ -141,7 +142,6 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/al-global-tech"><img src="https://github.com/al-global-tech.png?size=96" width="48" height="48" alt="al-global-tech" title="al-global-tech"></a>
 <a href="https://github.com/haloerkay"><img src="https://github.com/haloerkay.png?size=96" width="48" height="48" alt="haloerkay" title="haloerkay"></a>
 <a href="https://github.com/lazyboy1234"><img src="https://github.com/lazyboy1234.png?size=96" width="48" height="48" alt="lazyboy1234" title="lazyboy1234"></a>
-<a href="https://github.com/humoge7502"><img src="https://github.com/humoge7502.png?size=96" width="48" height="48" alt="humoge7502" title="humoge7502"></a>
 <a href="https://github.com/litil22"><img src="https://github.com/litil22.png?size=96" width="48" height="48" alt="litil22" title="litil22"></a>
 <a href="https://github.com/blazze-dev"><img src="https://github.com/blazze-dev.png?size=96" width="48" height="48" alt="blazze-dev" title="blazze-dev"></a>
 <a href="https://github.com/abhicris"><img src="https://github.com/abhicris.png?size=96" width="48" height="48" alt="abhicris" title="abhicris"></a>
