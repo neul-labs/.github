@@ -84,6 +84,7 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/sarankumar1325"><img src="https://github.com/sarankumar1325.png?size=96" width="48" height="48" alt="sarankumar1325" title="sarankumar1325"></a>
 <a href="https://github.com/annantsharmaa"><img src="https://github.com/annantsharmaa.png?size=96" width="48" height="48" alt="annantsharmaa" title="annantsharmaa"></a>
 <a href="https://github.com/shivam-self"><img src="https://github.com/shivam-self.png?size=96" width="48" height="48" alt="shivam-self" title="shivam-self"></a>
+<a href="https://github.com/marcelobregoli"><img src="https://github.com/marcelobregoli.png?size=96" width="48" height="48" alt="marcelobregoli" title="marcelobregoli"></a>
 <a href="https://github.com/humoge7502"><img src="https://github.com/humoge7502.png?size=96" width="48" height="48" alt="humoge7502" title="humoge7502"></a>
 <a href="https://github.com/bhodgens"><img src="https://github.com/bhodgens.png?size=96" width="48" height="48" alt="bhodgens" title="bhodgens"></a>
 <a href="https://github.com/ziyad455"><img src="https://github.com/ziyad455.png?size=96" width="48" height="48" alt="ziyad455" title="ziyad455"></a>
@@ -100,7 +101,6 @@ Merged a pull request here? Add a page to **[neul-labs/talent](https://github.co
 <a href="https://github.com/onkardongare"><img src="https://github.com/onkardongare.png?size=96" width="48" height="48" alt="onkardongare" title="onkardongare"></a>
 <a href="https://github.com/codewithshreyasshetty"><img src="https://github.com/codewithshreyasshetty.png?size=96" width="48" height="48" alt="codewithshreyasshetty" title="codewithshreyasshetty"></a>
 <a href="https://github.com/Ayan645"><img src="https://github.com/Ayan645.png?size=96" width="48" height="48" alt="Ayan645" title="Ayan645"></a>
-<a href="https://github.com/marcelobregoli"><img src="https://github.com/marcelobregoli.png?size=96" width="48" height="48" alt="marcelobregoli" title="marcelobregoli"></a>
 <a href="https://github.com/neilmorse"><img src="https://github.com/neilmorse.png?size=96" width="48" height="48" alt="neilmorse" title="neilmorse"></a>
 <a href="https://github.com/Jay-736-Github"><img src="https://github.com/Jay-736-Github.png?size=96" width="48" height="48" alt="Jay-736-Github" title="Jay-736-Github"></a>
 <a href="https://github.com/rodrigogomesantos"><img src="https://github.com/rodrigogomesantos.png?size=96" width="48" height="48" alt="rodrigogomesantos" title="rodrigogomesantos"></a>
